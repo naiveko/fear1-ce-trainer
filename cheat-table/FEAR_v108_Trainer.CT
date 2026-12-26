@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="46">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>1</ID>
+      <Description>"F.E.A.R. v1.08 基址修改器（HP/护甲/MP/弹药/投掷物）"</Description>
+      <Options moHideChildren="1"/>
+      <LastState/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>2</ID>
+          <Description>"1. 生命 / 护甲 / 慢动作(MP)"</Description>
+          <LastState/>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>3</ID>
+              <Description>"当前 HP"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101ACF28</Address>
+              <Offsets>
+                <Offset>4</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>4</ID>
+              <Description>"最大 HP"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101ACF28</Address>
+              <Offsets>
+                <Offset>C</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>5</ID>
+              <Description>"当前护甲"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101ACF28</Address>
+              <Offsets>
+                <Offset>8</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>6</ID>
+              <Description>"最大护甲"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101ACF28</Address>
+              <Offsets>
+                <Offset>10</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>7</ID>
+              <Description>"当前 MP（慢动作能量）"</Description>
+              <LastState/>
+              <VariableType>Float</VariableType>
+              <Address>101ABDB4</Address>
+              <Offsets>
+                <Offset>4B0</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>8</ID>
+              <Description>"最大 MP（慢动作上限）"</Description>
+              <LastState/>
+              <VariableType>Float</VariableType>
+              <Address>101AB074</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>30</ID>
+              <Description>"手电筒电量（上限 20，double；填 20 后勾选冻结 = 不耗电）"</Description>
+              <LastState/>
+              <VariableType>Double</VariableType>
+              <Address>101AB080</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>31</ID>
+              <Description>"手电筒电量上限（float，默认 20）"</Description>
+              <LastState/>
+              <VariableType>Float</VariableType>
+              <Address>101AB088</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>32</ID>
+              <Description>"手电筒回充速率（float，关灯时 +5.0/秒）"</Description>
+              <LastState/>
+              <VariableType>Float</VariableType>
+              <Address>101AB08C</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>9</ID>
+          <Description>"2. 武器弹药总量（弹药池）"</Description>
+          <LastState/>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>10</ID>
+              <Description>"弹药-97/388 型"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>7C</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>11</ID>
+              <Description>"弹药-7/170 型"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>78</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>12</ID>
+              <Description>"弹药-28/164 型"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>5C</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>13</ID>
+              <Description>"弹药-15/15 型"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>4C</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>14</ID>
+              <Description>"弹药-100 槽A（10/90 或 50/50）"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>10</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>15</ID>
+              <Description>"弹药-100 槽B（50/50 或 10/90）"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>60</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>16</ID>
+              <Description>"弹药-25/225 型"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>50</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>17</ID>
+              <Description>"弹药-30/170 型"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>70</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>18</ID>
+              <Description>"弹药-45/405 型"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>4</Offset>
+              </Offsets>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>19</ID>
+          <Description>"3. 投掷物"</Description>
+          <LastState/>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>20</ID>
+              <Description>"破片手雷 Frag（上限约 5）"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>18</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>21</ID>
+              <Description>"感应雷 Prox（上限约 5）"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>64</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>22</ID>
+              <Description>"遥控雷 Remote"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>68</Offset>
+              </Offsets>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>23</ID>
+              <Description>"投掷物未确认槽（+0x6C）"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB20</Address>
+              <Offsets>
+                <Offset>6C</Offset>
+              </Offsets>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>101</ID>
+          <Description>"4. 解锁全部武器与投掷物（持有标志数组，全 01 = 解锁）"</Description>
+          <LastState/>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>102</ID>
+              <Description>"全部武器/投掷物持有标志（19 字节，全 01 = 解锁）"</Description>
+              <LastState/>
+              <VariableType>Array of byte</VariableType>
+              <Address>101AAB24</Address>
+              <Offsets>
+                <Offset>0</Offset>
+              </Offsets>
+              <ByteLength>19</ByteLength>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>103</ID>
+              <Description>"已持有武器计数（只读参考）"</Description>
+              <LastState/>
+              <VariableType>4 Bytes</VariableType>
+              <Address>101AAB2C</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+  <Comments>基址说明（模块 GamXXXX.tmp 名称每次启动随机，但基址恒为 0x10000000，故以下均为固定绝对地址）：
+[0x101ACF28] = CPlayerStats(0x101AAB08)，+04 当前HP / +08 当前护甲 / +0C 最大HP / +10 最大护甲 / +18 弹药池指针。
+[0x101AAB20] 即 CPlayerStats+0x18 处的弹药池指针槽（池地址每次启动会变，本记录通过指针间接定位）。
+[0x101ABDB4] → CHUDSlowMo，+0x4B0 当前慢动作能量（float）；最大慢动作能量为静态 float 0x101AB074。
+弹药：+04 450(45/405型)、+10/+60 各 100、+4C 15/15型、+50 25/225型、+5C 28/164型、+70 30/170型、+78 7/170型、+7C 97/388型。
+投掷物：+18 破片手雷、+64 感应雷、+68 遥控雷、+6C 未确认。
+武器/投掷物持有标志（2026-12-20 补）：CPlayerStats+0x1C（静态槽 0x101AAB24）→ 19 字节数组，每字节 1=持有；全写 01 后 HUD 左上武器列表出现、滚轮可切枪（实测：清零→列表消失、滚轮失效；写回→恢复）。
+原第 4 组所列弹药池 +0x28..+0x48 的九个 1 不是持有标志（是池内另一类标志位），已移除该组。
+注意：写弹药/投掷物后 HUD 数字不会立刻刷新，需切换武器或使用一次才更新；投掷物有容量钳制（frag 写大值投掷后被压回 5）。
+手电筒（2026-12-20 补）：CPlayer 静态对象 0x101AACF8（vtable 0x1017DC34）+0x388 = 电量 double（0x101AB080），满 20.0；+0x390 上限 float 20（0x101AB088）；+0x394 回充速率 float 5.0/秒（0x101AB08C）；开灯每秒 -1.0，约 20 秒耗尽后自动熄灯。开灯时游戏每帧执行 fst qword [esi+0x388] 写回耗电值，所以把 0x101AB080 冻结成 20 即可不耗电。
+CE 验证（2026-12-20，CE 7.6 管理员，读档 Point of origin）：29 条记录全部解析正常（指针链落到 0x101AAB0C=135 等）；「当前 HP」勾选冻结后外部写 77 被回写 135，取消勾选后写 77 保持；「手电筒电量」Double 冻结后外部写 3.0 被回写 20.0；Array of byte 记录写 19×00 生效，但取消勾选不会回滚原值（仍 00），要恢复需手动改回 01。
+</Comments>
+</CheatTable>

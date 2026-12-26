@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="46">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>38</ID>
+      <Description>"F.E.A.R. Perseus Mandate (FEARXP2.exe) 静态基址修改器"</Description>
+      <Options moHideChildren="1"/>
+      <LastState/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+      <CheatEntry>
+        <ID>1</ID>
+        <Description>"1. 生命 / 护甲 / 慢动作(MP)"</Description>
+        <Options moHideChildren="1"/>
+        <LastState/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>2</ID>
+          <Description>"当前 HP"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232484</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>3</ID>
+          <Description>"最大 HP"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>1023248C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>4</ID>
+          <Description>"当前护甲（MP 条左侧盾）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232488</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>5</ID>
+          <Description>"最大护甲"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232490</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>6</ID>
+          <Description>"当前 MP（慢动作能量，float）"</Description>
+          <LastState/>
+          <VariableType>Float</VariableType>
+          <Address>10233794</Address>
+          <Offsets>
+            <Offset>4B0</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>7</ID>
+          <Description>"最大 MP（静态 float）"</Description>
+          <LastState/>
+          <VariableType>Float</VariableType>
+          <Address>102329F4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8</ID>
+          <Description>"最大 MP（慢动作对象内副本，可同步写）"</Description>
+          <LastState/>
+          <VariableType>Float</VariableType>
+          <Address>10233794</Address>
+          <Offsets>
+            <Offset>4AC</Offset>
+          </Offsets>
+        </CheatEntry>
+          <CheatEntry>
+            <ID>101</ID>
+            <Description>"手电筒电量（上限 30，double；填 30 后勾选冻结 = 不耗电）"</Description>
+            <LastState/>
+            <VariableType>Double</VariableType>
+            <Address>10232A00</Address>
+          </CheatEntry>
+          <CheatEntry>
+            <ID>102</ID>
+            <Description>"手电筒电量上限（float，默认 30）"</Description>
+            <LastState/>
+            <VariableType>Float</VariableType>
+            <Address>10232A08</Address>
+          </CheatEntry>
+          <CheatEntry>
+            <ID>103</ID>
+            <Description>"手电筒回充速率（float，关灯时 +5.0/秒）"</Description>
+            <LastState/>
+            <VariableType>Float</VariableType>
+            <Address>10232A0C</Address>
+          </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>9</ID>
+        <Description>"2. 武器弹药总量（弹药池 = 弹夹+备弹）"</Description>
+        <Options moHideChildren="1"/>
+        <LastState/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>10</ID>
+          <Description>"先进步枪 Advanced Rifle（350）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>0</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>11</ID>
+          <Description>"突击步枪 Assault Rifle（450）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>12</ID>
+          <Description>"加农炮 Cannon（100）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>1C</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>13</ID>
+          <Description>"闪电枪 Chain Lightning Gun（80）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>24</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>14</ID>
+          <Description>"榴弹发射器 Grenade Launcher（80）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>3C</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>15</ID>
+          <Description>"激光卡宾枪 Laser Carbine（600）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>4C</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>16</ID>
+          <Description>"转管机枪 Minigun（900）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>90</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>17</ID>
+          <Description>"导弹发射器 Missile Launcher（30）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>94</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>18</ID>
+          <Description>"钉枪 Nail Gun（250）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>98</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>19</ID>
+          <Description>"手枪/双枪 Pistol &amp; Dual Pistols（200）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>A8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>20</ID>
+          <Description>"等离子枪 Plasma Gun（100）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>AC</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>21</ID>
+          <Description>"半自动步枪 Semi-auto Rifle（200）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>BC</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>22</ID>
+          <Description>"霰弹枪 Shotgun（180）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>C4</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>23</ID>
+          <Description>"冲锋枪 Submachine Gun（500）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>C8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>24</ID>
+          <Description>"未确认武器槽 51（500）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>CC</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>25</ID>
+          <Description>"未确认武器槽 53（500）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>D4</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>26</ID>
+          <Description>"未确认武器槽 54（1000）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>D8</Offset>
+          </Offsets>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>27</ID>
+        <Description>"3. 投掷物（弹药池内）"</Description>
+        <Options moHideChildren="1"/>
+        <LastState/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>28</ID>
+          <Description>"部署炮塔 Deployable Turret（3）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>30</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>29</ID>
+          <Description>"破片手雷 Frag Grenade（5）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>38</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>30</ID>
+          <Description>"感应雷 Proximity Mine（5）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>B0</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>31</ID>
+          <Description>"遥控雷 Remote Charge（5）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>B4</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>32</ID>
+          <Description>"未确认投掷物槽 46（5）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>10232498</Address>
+          <Offsets>
+            <Offset>B8</Offset>
+          </Offsets>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>33</ID>
+        <Description>"4. 解锁全部武器与投掷物（持有标志数组）"</Description>
+        <Options moHideChildren="1"/>
+        <LastState/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>34</ID>
+          <Description>"全部武器/投掷物持有标志（25 字节，全 01 = 解锁）"</Description>
+          <LastState/>
+          <VariableType>Array of byte</VariableType>
+          <Address>1023249C</Address>
+          <Offsets>
+            <Offset>0</Offset>
+          </Offsets>
+          <ByteLength>25</ByteLength>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>35</ID>
+          <Description>"已持有武器计数（只读参考）"</Description>
+          <LastState/>
+          <VariableType>4 Bytes</VariableType>
+          <Address>102324A4</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>36</ID>
+        <Description>"5. 一键（解锁武器/投掷物+弹药写满；已在 CE 7.6 内验证）"</Description>
+        <Options moHideChildren="1"/>
+        <LastState/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>37</ID>
+          <Description>"一键：解锁全部武器+投掷物，并把全部弹药/投掷物写满"</Description>
+          <LastState/>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+local stats = 0x10232480
+local owned = readInteger(stats + 0x1C)
+if owned and owned ~= 0 then
+  local t = {}
+  for i = 1, 25 do t[i] = 1 end
+  writeBytes(owned, t)
+end
+local pool = readInteger(stats + 0x18)
+if pool and pool ~= 0 then
+  writeInteger(pool + 0x0, 350)
+  writeInteger(pool + 0x8, 450)
+  writeInteger(pool + 0x1C, 100)
+  writeInteger(pool + 0x24, 80)
+  writeInteger(pool + 0x3C, 80)
+  writeInteger(pool + 0x4C, 600)
+  writeInteger(pool + 0x90, 900)
+  writeInteger(pool + 0x94, 30)
+  writeInteger(pool + 0x98, 250)
+  writeInteger(pool + 0xA8, 200)
+  writeInteger(pool + 0xAC, 100)
+  writeInteger(pool + 0xBC, 200)
+  writeInteger(pool + 0xC4, 180)
+  writeInteger(pool + 0xC8, 500)
+  writeInteger(pool + 0xCC, 500)
+  writeInteger(pool + 0xD4, 500)
+  writeInteger(pool + 0xD8, 1000)
+  writeInteger(pool + 0x30, 3)
+  writeInteger(pool + 0x38, 5)
+  writeInteger(pool + 0xB0, 5)
+  writeInteger(pool + 0xB4, 5)
+  writeInteger(pool + 0xB8, 5)
+end
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+{$asm}</AssemblerScript>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+  <Comments>F.E.A.R. Perseus Mandate（FEARXP2.exe，Platinum Collection 资料片2）静态基址表。
+主模块基址恒为 0x10000000；CPlayerStats = 0x10232480（vtable 0x10200458；两次重启同址）：
+  +0x04 当前HP(int) / +0x08 当前护甲(int) / +0x0C 最大HP / +0x10 最大护甲
+  +0x18 弹药池指针槽（Address=10232498 + Offset）
+  +0x1C 已持有武器字节数组指针槽（Address=10232480 Offset=0x1C）
+  +0x24 已持有武器计数（guns 后=25）
+慢动作：当前MP = [0x10233794]+0x4B0（float）；最大MP 静态 float 0x102329F4；对象内副本 [0x10233794]+0x4AC。
+弹药池：每项=该口径总弹量(弹夹+备弹)。数值为 consoles guns 后实测。
+解锁武器：CPlayerStats+0x1C → 25 字节持有标志数组（1=持有）；写满 25 个 0x01 解锁全部武器与投掷物（实测：清零后 HUD 武器列表消失、滚轮不可切枪；写回 01 后列表恢复、可切枪）。
+注意：进关卡后引擎还会加载随机基址的 Gam*.tmp 副本，与静态地址无关，不要用它当锚点。
+手电筒（2026-12-20 补）：CPlayer 静态对象 0x10232678（vtable 0x101FFA4C）+0x388 = 电量 double（0x10232A00），满 30.0；+0x390 上限 float 30（0x10232A08）；+0x394 回充速率 float 5.0/秒（0x10232A0C）；开灯每秒 -1.0，约 30 秒耗尽后自动熄灯。开灯时游戏每帧 fst qword [esi+0x388] 写回，冻结 30 即可不耗电。
+CE 验证（2026-12-20，CE 7.6 管理员，New game Moderate Interval 01）：41 条记录全部解析正常；「当前 HP」勾选冻结后外部写 77 被回写 100，取消勾选后写 77 保持；「一键」脚本启用成功（持有数组 25 字节→全 01，池按上限写满：pool[0]=350、[8]=450、[0x30]=3）；取消勾选 Active=false。
+</Comments>
+</CheatTable>
